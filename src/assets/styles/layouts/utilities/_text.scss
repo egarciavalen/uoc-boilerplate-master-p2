@@ -2,15 +2,11 @@
 
 .u-text {
   @at-root #{&}__color {
-    @at-root #{&}--alternate {
-      color: variables.$alternate-font-color;
-    }
+    @at-root #{&}--alternate { color: variables.$alternate-font-color; }
   }
 
   @at-root #{&}__fill {
-    @at-root #{&}--alternate {
-      fill: variables.$alternate-element-color;
-    }
+    @at-root #{&}--alternate { fill: variables.$alternate-element-color; }
   }
 
   @at-root #{&}__background {

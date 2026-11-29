@@ -6,14 +6,10 @@
   padding-top: 2rem;
   background-color: variables.$background-primary-color;
 
-  @include mixins.not-mobile() {
-    flex-direction: column;  
-  }
+  @include mixins.not-mobile() { flex-direction: column; }
 
   // *** CONTACT ***
-  @at-root #{&}__contact {
-    padding-bottom: 1rem;
-  }
+  @at-root #{&}__contact { padding-bottom: 1rem; }
   
   // *** WEBINFO ***
   @at-root #{&}__webinfo {
@@ -31,9 +27,7 @@
       margin-left: 2rem;
     }
 
-    @include mixins.computer() {
-      margin-left: 5rem;
-    }
+    @include mixins.computer() { margin-left: 5rem; }
   }
 
   // *** LOGO ***
@@ -51,13 +45,9 @@
 
     margin-top: 0.3rem;
 
-    @include mixins.not-mobile() {
-      @include mixins.base-flex;
-    }
+    @include mixins.not-mobile() { @include mixins.base-flex; }
 
-    @include mixins.tablet() {
-      flex-direction: column;
-    }
+    @include mixins.tablet() { flex-direction: column; }
   }
 
   // *** SOCIAL ***
@@ -103,9 +93,7 @@
 
     // *** UOC IMG ***
     @at-root #{&}--img {
-      @include mixins.not-mobile() {
-        max-width: 20rem;  
-      }
+      @include mixins.not-mobile() { max-width: 20rem; }
     }
   }
 }
@@ -121,7 +109,5 @@
 }
 
 .c-footer__uoc--img {
-  @include mixins.not-mobile() {
-    max-width: 20rem;  
-  } 
+  @include mixins.not-mobile() { max-width: 20rem; } 
 }

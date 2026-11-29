@@ -4,23 +4,23 @@ $html-font-weight: 400;
 $html-font-style: normal;
 
 // Colores de fondo
-$background-primary-color: #4C212A;
-$background-secondary-color: #7EA172;
-$background-tertiary-color: #C7CB85;
+$background-primary-color: #4c212a;
+$background-secondary-color: #7ea172;
+$background-tertiary-color: #c7Cb85;
 $background-alternate-color: #000078;
 
-$form-background-color: oklch(0.9029 0.0814 146.12); // USO DE NUEVOS COLORES
+$form-background-color: oklch(.9029 .0814 146.12); // USO DE NUEVOS COLORES
 $form-button-background-color: #0a5f0e;
 
-$c-userform__label-background-color: oklab(75.387% -0.08928 0.03026);
+$c-userform__label-background-color: oklab(75.387% -.08928 .03026);
 
 // Color de letra
 $normal-font-color: #000;
-$alternate-font-color: #FFFF;
+$alternate-font-color: #fff;
 
 // Color de otros elementos
 $normal-element-color: #000;
-$alternate-element-color: #FFFF;
+$alternate-element-color: #fff;
 
 // Tamaños (unidades rem)
 $p-mobile-size: 1.5rem;

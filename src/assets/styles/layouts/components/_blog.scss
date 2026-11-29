@@ -22,9 +22,7 @@
     }
 
     // *** HEADER TITLE ***
-    @at-root #{&}--title {
-      grid-area: a;
-    }
+    @at-root #{&}--title {  grid-area: a; }
 
     // *** HEADER AUTHOR ***
     @at-root #{&}--author {
@@ -37,13 +35,9 @@
       font-size: variables.$c-blog__header--link-mobile-size;
       color: variables.$alternate-font-color;
 
-      @include mixins.tablet() {
-        font-size: variables.$c-blog__header--link-tablet-size;
-      }
+      @include mixins.tablet() {  font-size: variables.$c-blog__header--link-tablet-size;  }
 
-      @include mixins.computer() {
-        font-size: variables.$c-blog__header--link-computer-size;
-      }
+      @include mixins.computer() { font-size: variables.$c-blog__header--link-computer-size; }
     }
   }
 
@@ -55,17 +49,13 @@
     border-radius: functions.percentageOf(5);
 
     // *** LIST UL ***
-    @at-root #{&}--ul {
-      margin-top: 1rem;
-    }
+    @at-root #{&}--ul { margin-top: 1rem; }
   }
 
   // *** SECTION ***
   @at-root #{&}__section {
     // *** SECTION FLEX ***
-    @at-root #{&}--flex {
-      @include mixins.base-flex;
-    }
+    @at-root #{&}--flex { @include mixins.base-flex; }
   }
   
   // *** FIGURE ***
@@ -80,13 +70,9 @@
     @at-root #{&}--image {
       max-width: variables.$c-blog__figure--image-mobile-size;
 
-      @include mixins.tablet() {
-        max-width: variables.$c-blog__figure--image-tablet-size;
-      }
+      @include mixins.tablet() {  max-width: variables.$c-blog__figure--image-tablet-size; }
 
-      @include mixins.computer() {
-        max-width: variables.$c-blog__figure--image-computer-size;
-      }
+      @include mixins.computer() { max-width: variables.$c-blog__figure--image-computer-size; }
     }
   }
 }
@@ -102,17 +88,11 @@
 }
 
 // Uso de :has()
-.c-blog__list:has(.c-blog__list--ul) {
-  padding-block: functions.addSubstractHalf(1, "add");
-}
+.c-blog__list:has(.c-blog__list--ul) { padding-block: functions.addSubstractHalf(1, "add"); }
 
 
 // Uso de :is
-.c-blog__section > :is(blockquote, q) {
-  margin-bottom: 3rem;
-}
+.c-blog__section > :is(blockquote, q) { margin-bottom: 3rem; }
 
 // Uso de :where
-.c-blog__section > :where(blockquote, q) {
-  margin-top: 4rem;
-}
+.c-blog__section > :where(blockquote, q) { margin-top: 4rem; }

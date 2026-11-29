@@ -6,11 +6,7 @@ blockquote {
   font-style: italic;
   font-weight: bold;
 
-  @include mixins.tablet() {
-    font-size: variables.$blockquoute-tablet-size;
-  }
+  @include mixins.tablet() { font-size: variables.$blockquoute-tablet-size; }
 
-  @include mixins.computer() {
-    font-size: variables.$blockquoute-computer-size;
-  }
+  @include mixins.computer() { font-size: variables.$blockquoute-computer-size; }
 }

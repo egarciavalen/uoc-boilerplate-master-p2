@@ -1,31 +1,21 @@
 @use "../settings/variables";
 @use "../tools/mixins";
 
-form {
-  padding: 1.5rem;
-}
+form { padding: 1.5rem; }
 
 label {
   font-size: variables.$label-mobile-size;
   font-weight: bold; 
   
-  @include mixins.tablet() {
-    font-size: variables.$label-tablet-size;
-  }
+  @include mixins.tablet() { font-size: variables.$label-tablet-size; }
 
-  @include mixins.computer() {
-    font-size: variables.$label-computer-size;
-  }
+  @include mixins.computer() { font-size: variables.$label-computer-size; }
 }
 
 input {
   font-size: variables.$input-mobile-size;
   
-  @include mixins.tablet() {
-    font-size: variables.$input-tablet-size;
-  }
+  @include mixins.tablet() { font-size: variables.$input-tablet-size; }
 
-  @include mixins.computer() {
-    font-size: variables.$input-computer-size;
-  }
+  @include mixins.computer() { font-size: variables.$input-computer-size; }
 }

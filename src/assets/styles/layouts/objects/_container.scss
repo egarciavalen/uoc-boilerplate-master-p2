@@ -9,8 +9,6 @@
   @at-root #{&}--reduced {
     max-width: functions.percentageOf(80);
 
-    @include mixins.not-mobile() {
-      max-width: functions.percentageOf(60);  
-    }
+    @include mixins.not-mobile() { max-width: functions.percentageOf(60); }
   }
 }

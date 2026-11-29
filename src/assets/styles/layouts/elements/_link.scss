@@ -6,15 +6,8 @@ a {
   font-size: variables.$a-mobile-size;
   color: variables.$normal-font-color;
 
-  @include mixins.tablet() {
-    font-size: variables.$a-tablet-size;
-  }
-
-  @include mixins.computer() {
-    font-size: variables.$a-computer-size;
-  }
+  @include mixins.tablet() { font-size: variables.$a-tablet-size; }
+  @include mixins.computer() { font-size: variables.$a-computer-size; }
 }
 
-a:hover {
-  text-decoration: none;
-}
+a:hover { text-decoration: none; }

@@ -6,11 +6,7 @@ figcaption {
   color: variables.$normal-font-color;
   text-align: variables.$figcaption-mobile-size;
 
-  @include mixins.tablet() {
-    font-size: variables.$figcaption-tablet-size;
-  }
+  @include mixins.tablet() { font-size: variables.$figcaption-tablet-size; }
 
-  @include mixins.computer() {
-    font-size: variables.$figcaption-computer-size;
-  }
+  @include mixins.computer() { font-size: variables.$figcaption-computer-size; }
 }

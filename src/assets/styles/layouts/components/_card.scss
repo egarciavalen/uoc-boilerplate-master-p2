@@ -8,9 +8,7 @@
   align-items: center;
   justify-content: center;
 
-  @include mixins.computer() {
-    gap: variables.$gap-cards;
-  }
+  @include mixins.computer() { gap: variables.$gap-cards; }
 
   // *** CARD ***
   @at-root #{&}__card {
@@ -31,26 +29,18 @@
       font-size: variables.$c-cards__card--title-mobile-size;
       font-weight: bold;
 
-      @include mixins.tablet() {
-        font-size: variables.$c-cards__card--title-tablet-size;
-      }
+      @include mixins.tablet() { font-size: variables.$c-cards__card--title-tablet-size; }
 
-      @include mixins.computer() {
-        font-size: variables.$c-cards__card--title-computer-size;
-      }
+      @include mixins.computer() { font-size: variables.$c-cards__card--title-computer-size; }
     }
 
     // *** CARD TEXT ***
     @at-root #{&}--text {
       font-size: variables.$c-cards__card--text-mobile-size;
       
-      @include mixins.tablet() {
-        font-size: variables.$c-cards__card--text-tablet-size;
-      }
+      @include mixins.tablet() { font-size: variables.$c-cards__card--text-tablet-size; }
 
-      @include mixins.computer() {
-        font-size: variables.$c-cards__card--text-computer-size;
-      }
+      @include mixins.computer() { font-size: variables.$c-cards__card--text-computer-size; }
     }
 
     // *** CARD IMG ***

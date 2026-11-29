@@ -31,13 +31,9 @@
   @at-root #{&}__help {
     font-size: variables.$c-userform__help-mobile-size;
     
-    @include mixins.tablet() {
-      font-size: variables.$c-userform__help-tablet-size;
-    }
+    @include mixins.tablet() { font-size: variables.$c-userform__help-tablet-size; }
 
-    @include mixins.computer() {
-      font-size: variables.$c-userform__help-computer-size;
-    }
+    @include mixins.computer() { font-size: variables.$c-userform__help-computer-size; }
   }
 
   // *** BUTTON ***
@@ -47,13 +43,9 @@
     margin-bottom: 1rem;
     font-size: variables.$c-userform__button-mobile-size;
     
-    @include mixins.tablet() {
-      font-size: variables.$c-userform__button-tablet-size;
-    }
+    @include mixins.tablet() { font-size: variables.$c-userform__button-tablet-size; }
 
-    @include mixins.computer() {
-      font-size: variables.$c-userform__button-computer-size;
-    }
+    @include mixins.computer() { font-size: variables.$c-userform__button-computer-size; }
   }
 
   // *** LABEL ***

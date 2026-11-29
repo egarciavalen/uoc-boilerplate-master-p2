@@ -14,17 +14,9 @@
 
   // *** TITLE ***
   @at-root #{&}__title {
-    @at-root #{&}--one {
-      border-radius: functions.percentageOf(10);
-    }
-
-    @at-root #{&}--two {
-      border-radius: functions.percentageOf(10);
-    }
-
-    @at-root #{&}--three {
-      border-radius: functions.percentageOf(10);
-    }
+    @at-root #{&}--one { border-radius: functions.percentageOf(10); }
+    @at-root #{&}--two { border-radius: functions.percentageOf(10); }
+    @at-root #{&}--three { border-radius: functions.percentageOf(10); }
   }  
 
   // *** ENLACE ***
@@ -54,9 +46,7 @@
       grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
     }
 
-    .c-poster__image {
-      grid-area: 1 / 1 / -2 / -1;
-    }
+    .c-poster__image { grid-area: 1 / 1 / -2 / -1; }
 
     .c-poster__title--one, .c-poster__title--two, .c-poster__title--three {
       @include mixins.base-flex;
@@ -68,17 +58,11 @@
       border-radius: functions.percentageOf(0);
     }
 
-    .c-poster__title--one {
-      grid-area: a;
-    }
+    .c-poster__title--one { grid-area: a; }
 
-    .c-poster__title--two {
-      grid-area: b;
-    }
+    .c-poster__title--two { grid-area: b; }
 
-    .c-poster__title--three {
-      grid-area: e;
-    }
+    .c-poster__title--three { grid-area: e; }
 
     .c-poster__jornadas {
       @include mixins.base-flex;
