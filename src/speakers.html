@@ -36,11 +36,14 @@
         <div class="c-cards">
           <!-- Alicia -->
           <div class="c-cards__card card">
-            <img
-              class="c-cards__card--img card-img-top"
-              src="./assets/images/persons/alicia_rodriguez_lopez.jpg"
-              alt="Fotografía de Alicia Rodríguez López"
-            />
+
+            <!-- USO DE PICTURE: DIRECCIÓN DEL ARTE -->
+            <picture>
+                <source media="(width < 1200px)" srcset="./assets/images/persons/alicia_rodriguez_lopez_640.jpg?as=webp" />
+                <source media="(width >= 1200px)" srcset="./assets/images/persons/alicia_rodriguez_lopez_1920.jpg?as=webp" />
+                <img class="c-cards__card--img card-img-top" src="./assets/images/persons/alicia_rodriguez_lopez_1920.jpg?as=webp" alt="Fotografía de Alicia Rodríguez López">
+            </picture>
+
             <div class="c-cards__card--body card-body ">
               <h5 class="c-cards__card--title card-title">Alicia Rodríguez López</h5>
               <p class="c-cards__card--text card-text">
@@ -53,7 +56,7 @@
           <div class="c-cards__card card">
             <img
               class="c-cards__card--img card-img-top"
-              src="./assets/images/persons/carla_gomez_sanchez.jpg"
+              src="./assets/images/persons/carla_gomez_sanchez.jpg?as=webp"
               alt="Fotografía de Carla Gómez Sánchez"
             />
             <div class="c-cards__card--body card-body">
@@ -68,7 +71,7 @@
           <div class="c-cards__card card">
             <img
               class="c-cards__card--img card-img-top"
-              src="./assets/images/persons/cristina_castillo_medina.jpg"
+              src="./assets/images/persons/cristina_castillo_medina.jpg?as=webp"
               alt="Fotografía de Cristina Castillo Medina"
             />
             <div class="c-cards__card--body card-body">
@@ -83,7 +86,7 @@
           <div class="c-cards__card card">
             <img
               class="c-cards__card--img card-img-top"
-              src="./assets/images/persons/esteban_blanco_torres.jpg"
+              src="./assets/images/persons/esteban_blanco_torres.jpg?as=webp"
               alt="Fotografía de Esteban Blanco Torres"
             />
             <div class="c-cards__card--body card-body">
@@ -98,7 +101,7 @@
           <div class="c-cards__card card">
             <img
               class="c-cards__card--img card-img-top"
-              src="./assets/images/persons/mateo_fernandez_garcia.jpg"
+              src="./assets/images/persons/mateo_fernandez_garcia.jpg?as=webp"
               alt="Fotografía de Mateo Fernández García"
             />
             <div class="c-cards__card--body card-body">
@@ -113,7 +116,7 @@
           <div class="c-cards__card card">
             <img
               class="c-cards__card--img card-img-top"
-              src="./assets/images/persons/ramon_lozano_flores.jpg"
+              src="./assets/images/persons/ramon_lozano_flores.jpg?as=webp"
               alt="Fotografía de Ramón Lozano Flores"
             />
             <div class="c-cards__card--body card-body">
