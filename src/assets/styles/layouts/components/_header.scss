@@ -46,5 +46,10 @@
 
       @include mixins.computer() { margin-top: initial; }
     }
+
+    // *** NAV ACTUAL ***
+    @at-root #{&}--actual {
+      text-decoration: none;
+    }
   }
 }
