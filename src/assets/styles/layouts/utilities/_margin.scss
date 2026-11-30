@@ -1,0 +1,11 @@
+.u-margin {
+  @at-root #{&}__top {
+    margin-top: 1.5rem;
+  }
+
+  @at-root #{&}__bottom {
+    margin-top: 1rem;
+  }
+}
+
+

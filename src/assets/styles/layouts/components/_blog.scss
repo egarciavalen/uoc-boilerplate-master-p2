@@ -62,7 +62,6 @@
         @include mixins.base-flex; 
         // Para que no quede un elemento debajo de otro
         flex-wrap: initial;
-        align-items: center;
       }
     }
   }
