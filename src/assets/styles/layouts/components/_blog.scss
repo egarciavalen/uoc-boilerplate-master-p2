@@ -55,7 +55,14 @@
   // *** SECTION ***
   @at-root #{&}__section {
     // *** SECTION FLEX ***
-    @at-root #{&}--flex { @include mixins.base-flex; }
+    @at-root #{&}--flex { 
+      @include mixins.computer() {
+        @include mixins.base-flex; 
+        // Para que no quede un elemento debajo de otro
+        flex-wrap: initial;
+        align-items: center;
+      }
+    }
   }
   
   // *** FIGURE ***
