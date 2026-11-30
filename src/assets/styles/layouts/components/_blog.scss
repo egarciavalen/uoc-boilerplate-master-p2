@@ -21,8 +21,10 @@
       object-fit: cover;
     }
 
-    // *** HEADER TITLE ***
-    @at-root #{&}--title {  grid-area: a; }
+    // *** HEADER TEXT ***
+    @at-root #{&}--text {  grid-area: a; }
+
+    @at-root #{&}--title {  display: block; }
 
     // *** HEADER AUTHOR ***
     @at-root #{&}--author {

@@ -2,7 +2,10 @@
 
 .u-text {
   @at-root #{&}__color {
-    @at-root #{&}--alternate { color: variables.$alternate-font-color; }
+    @at-root #{&}--alternate { 
+      color: variables.$alternate-font-color; 
+      background-color: inherit;
+    }
   }
 
   @at-root #{&}__fill {

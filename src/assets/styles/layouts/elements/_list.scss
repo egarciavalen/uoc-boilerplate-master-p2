@@ -13,6 +13,7 @@ ol {
   list-style: none;
   // Reinicio para eliminar los números por defecto 
   counter-reset: item;  
+  background-color: inherit;
 
   @include mixins.tablet() {
     font-size: variables.$ol-tablet-size;
