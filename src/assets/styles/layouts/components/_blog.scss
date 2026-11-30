@@ -102,7 +102,7 @@
 
 
 // Uso de :is
-.c-blog__section > :is(blockquote, q) { margin-bottom: 3rem; }
+.c-blog__section > :is(blockquote, .c-blog__section--quote) { margin-bottom: 2rem; }
 
 // Uso de :where
-.c-blog__section > :where(blockquote, q) { margin-top: 4rem; }
+.c-blog__section > :where(blockquote, .c-blog__section--quote) { margin-top: 2rem; }
