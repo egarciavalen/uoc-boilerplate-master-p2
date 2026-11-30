@@ -7,6 +7,7 @@
   height: variables.$form-height-mobile-size;
   
   margin-top: 1rem;
+  color:inherit;
   background-color: variables.$form-background-color;
   border: 0.3rem solid variables.$background-primary-color;
   border-radius: functions.percentageOf(5);
@@ -52,6 +53,7 @@
   @at-root #{&}__label {
     padding: 0.2rem;
     margin-bottom: functions.addSubstractHalf(0.5, "add");
+    color:inherit;
     background-color: variables.$c-userform__label-background-color;
     border-radius: functions.percentageOf(10);
   }

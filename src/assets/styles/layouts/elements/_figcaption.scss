@@ -4,7 +4,8 @@
 figcaption {
   font-size: 1.3rem;
   color: variables.$normal-font-color;
-  text-align: variables.$figcaption-mobile-size;
+  text-align: center;
+  background-color: inherit;
 
   @include mixins.tablet() { font-size: variables.$figcaption-tablet-size; }
 

@@ -5,6 +5,7 @@ a {
   padding: 0.1rem;
   font-size: variables.$a-mobile-size;
   color: variables.$normal-font-color;
+  background-color: inherit;
 
   @include mixins.tablet() { font-size: variables.$a-tablet-size; }
   @include mixins.computer() { font-size: variables.$a-computer-size; }

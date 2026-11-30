@@ -14,12 +14,14 @@
   @at-root #{&}__card {
     max-width: 20rem;
     margin-top: 1rem;
+    color:inherit;
     text-align: center;
     background-color: variables.$background-primary-color;
 
     // *** CARD BODY ***
     @at-root #{&}--body {
       padding: 1rem;
+      color:inherit;
       background-color: variables.$background-tertiary-color;
       border: 0.3rem solid variables.$background-primary-color;
     }

@@ -4,6 +4,7 @@
 .c-footer {
   @include mixins.base-flex;
   padding-top: 2rem;
+  color:inherit;
   background-color: variables.$background-primary-color;
 
   @include mixins.not-mobile() { flex-direction: column; }
@@ -67,6 +68,7 @@
   // *** UOC ***
   @at-root #{&}__uoc {
     padding-block: 1rem;
+    color:inherit;
     background-color: variables.$background-alternate-color;
 
     // *** UOC LOGO ***

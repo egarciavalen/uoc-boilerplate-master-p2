@@ -1,3 +1,6 @@
 @use "../settings/variables";
 
-body { background-color: variables.$background-secondary-color; }
+body { 
+  color:inherit;
+  background-color: variables.$background-secondary-color; 
+}

@@ -34,6 +34,7 @@
     @at-root #{&}--link {
       font-size: variables.$c-blog__header--link-mobile-size;
       color: variables.$alternate-font-color;
+      background-color: inherit;
 
       @include mixins.tablet() {  font-size: variables.$c-blog__header--link-tablet-size;  }
 
@@ -44,6 +45,7 @@
   // *** LIST ***
   @at-root #{&}__list {
     padding-bottom: 1rem;
+    color:inherit;
     background-color: variables.$background-tertiary-color;
     border: 0.3rem solid variables.$background-primary-color;
     border-radius: functions.percentageOf(5);
