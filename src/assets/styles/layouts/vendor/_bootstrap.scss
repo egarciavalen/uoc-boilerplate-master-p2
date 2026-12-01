@@ -3,8 +3,9 @@
 @use "../settings/variables";
 
 
-// Color del botón
-$primary: variables.$form-button-background-color;
+$theme-colors: (
+  "primary": variables.$form-button-background-color
+);
 
 // Fuente de letra
 $font-family-base: variables.$html-font-family;
